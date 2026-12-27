@@ -1,3 +1,4 @@
+
 {
     "geode": "6.1.0",
     "gd": {
@@ -6,9 +7,12 @@
     },
     "id": "le0no.clickcheat",
     "name": "Clickcheat",
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "developer": "le0no",
-    "description": "Мод с безопасным режимом",
+    "description": "Мод с безопасным режимом и меню",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    },
     "settings": {
         "safe-mode": {
             "name": "Safe Mode",
