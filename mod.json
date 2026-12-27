@@ -1,4 +1,3 @@
-
 {
     "geode": "6.1.0",
     "gd": {
@@ -7,9 +6,9 @@
     },
     "id": "le0no.clickcheat",
     "name": "Clickcheat",
-    "version": "v1.0.1",
+    "version": "v1.1.0",
     "developer": "le0no",
-    "description": "Мод с безопасным режимом и меню",
+    "description": "Мод с Safe Mode, Noclip, Speedhack и Replay Bot",
     "dependencies": {
         "geode.node-ids": ">=v1.23.3"
     },
@@ -23,6 +22,12 @@
         "noclip": {
             "name": "Noclip",
             "description": "Отключает смерть от препятствий",
+            "type": "bool",
+            "default": false
+        },
+        "speedhack": {
+            "name": "Speedhack (0.5x)",
+            "description": "Замедляет игру в два раза для точной записи",
             "type": "bool",
             "default": false
         }
