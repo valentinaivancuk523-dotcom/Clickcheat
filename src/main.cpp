@@ -9,9 +9,11 @@ bool isSafeModeActive() {
            Mod::get()->getSettingValue<bool>("noclip");
 }
 
-class ClickcheatPopup : public geode::Popup<> {
+class ClickcheatPopup : public geode::Popup {
 protected:
-    bool setup() override {
+    bool init() override {
+        if (!Popup::init(260.f, 160.f)) return false;
+
         this->setTitle("Clickcheat Menu");
 
         auto menu = CCMenu::create();
@@ -59,11 +61,11 @@ protected:
 public:
     static ClickcheatPopup* create() {
         auto ret = new ClickcheatPopup();
-        if (ret && ret->initAnchored(260.f, 160.f)) {
+        if (ret && ret->init()) {
             ret->autorelease();
             return ret;
         }
-        CC_SAFE_DELETE(ret);
+        delete ret;
         return nullptr;
     }
 };
