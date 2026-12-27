@@ -1,0 +1,26 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "le0no.clickcheat",
+    "name": "Clickcheat",
+    "version": "v1.0.0",
+    "developer": "le0no",
+    "description": "Мод с безопасным режимом",
+    "settings": {
+        "safe-mode": {
+            "name": "Safe Mode",
+            "description": "Блокирует отправку прогресса при использовании читов",
+            "type": "bool",
+            "default": true
+        },
+        "noclip": {
+            "name": "Noclip",
+            "description": "Отключает смерть от препятствий",
+            "type": "bool",
+            "default": false
+        }
+    }
+}
